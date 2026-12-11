@@ -21,5 +21,5 @@ class Demo {
 
     int e = 30;
     int f = 40;
-
+    int d = e + f;
 }
