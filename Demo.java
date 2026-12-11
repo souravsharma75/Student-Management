@@ -11,4 +11,7 @@ class Demo {
     
   System.out.println("Hello from Team, Hope all are doing well..")
 
+    int a = 10;
+    int b = 20;
+    int c = a + b;
 }
