@@ -1,8 +1,14 @@
 class Demo {
-  System.out.println("Hello from Main Head")
+    // JIRA-STORY-101
+    public void m1() {
+        // logic
+    }
 
     // JIRA STORY-102
     public void m2() {
-      // code
+        // code
     }
+    
+  System.out.println("Hello from Team, Hope all are doing well..")
+
 }
