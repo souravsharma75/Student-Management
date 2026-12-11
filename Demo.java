@@ -15,6 +15,11 @@ class Demo {
     int b = 20;
     int c = a + b;
 
+
     System.out.println(c);
     System.out.println("Result Successful")
+
+    int e = 30;
+    int f = 40;
+
 }
