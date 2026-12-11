@@ -14,4 +14,7 @@ class Demo {
     int a = 10;
     int b = 20;
     int c = a + b;
+
+    int e = 30;
+    int f = 40;
 }
